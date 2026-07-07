@@ -1,2 +1,4 @@
 Git Trainigs
 Git Training Assignment
+Git Training Assignment changed
+Git Training feature updated
